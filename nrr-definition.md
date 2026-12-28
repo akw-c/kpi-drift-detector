@@ -1,10 +1,10 @@
 # NRR definition
 
 - KPI: Net Revenue Retention (NRR)
-- Version: v1.0
-- Effective from: 01-Jan-2024
-- Minimum opening ARR: 0 (USD thousand)
-- Reason for this version: Original definition, every customer counts
+- Version: v2.0
+- Effective from: 01-Jul-2026
+- Minimum opening ARR: 150 (USD thousand)
+- Reason for this version: Small customers excluded to focus on enterprise accounts
 - Approved by: CFO (fictional)
 
 ## Rules
